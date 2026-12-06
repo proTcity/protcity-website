@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "refreshedAt": "2026-12-05T15:04:55+00:00",
+  "refreshedAt": "2026-12-06T15:04:55+00:00",
   "attribution": {
     "provider": "AgID - Cruscotto Italia",
     "providerUrl": "https://cruscotto-italia.dati.gov.it/",
@@ -14,23 +14,23 @@
       "name": "Roma",
       "province": "RM",
       "region": "Lazio",
-      "upstreamGeneratedAt": "2026-12-05T15:04:55+00:00",
+      "upstreamGeneratedAt": "2026-12-06T15:04:55+00:00",
       "population": {
         "value": 2745062,
         "reference": "1 gennaio 2026 (stima)",
         "source": "ISTAT POSAS"
       },
       "weather": {
-        "validAt": "2026-12-05T15:00:00Z",
-        "run": "2026120512",
+        "validAt": "2026-12-06T15:00:00Z",
+        "run": "2026120612",
         "description": "Cielo sereno",
-        "temperatureC": 11.5,
+        "temperatureC": 12.1,
         "min24hC": 1.9,
-        "max24hC": 12.6,
+        "max24hC": 12.1,
         "precipitation24hMm": 0,
-        "humidityPct": 44,
-        "windKmh": 2.4,
-        "maxGust24hKmh": 16.5,
+        "humidityPct": 63,
+        "windKmh": 1.4,
+        "maxGust24hKmh": 17,
         "source": "ItaliaMeteo ICON-2I",
         "license": "CC BY 4.0"
       },
@@ -97,7 +97,7 @@
         "source": "ISTAT"
       },
       "officialLive": {
-        "refreshedAt": "2026-12-05T18:48:55.108Z",
+        "refreshedAt": "2026-12-06T18:45:24.074Z",
         "sourceStatus": "live",
         "items": [
           {
@@ -189,24 +189,6 @@
             "longitude": null,
             "locationPrecision": "citywide",
             "ctaUrl": "https://www.comune.roma.it/web/it/informazione-di-servizio.page?contentId=IDS1675889"
-          },
-          {
-            "id": "cafb1fe0e65729af1f99",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Roma Capitale",
-            "verified": true,
-            "title": "Allerta pioggia (GIALLA) dalle prime ore di lunedi 16 novembre 2026 e per le successive 12 ore",
-            "summary": "Avviso ufficiale per il territorio comunale. Apri la fonte per durata, aree interessate e indicazioni complete.",
-            "category": "Allerta meteo",
-            "status": "active",
-            "publishedAt": "2026-11-15T10:00:00.000Z",
-            "startsAt": "2026-11-15T10:00:00.000Z",
-            "endsAt": null,
-            "latitude": null,
-            "longitude": null,
-            "locationPrecision": "citywide",
-            "ctaUrl": "https://www.comune.roma.it/web/it/informazione-di-servizio.page?contentId=IDS1674797"
           }
         ]
       }
@@ -217,23 +199,23 @@
       "name": "Milano",
       "province": "MI",
       "region": "Lombardia",
-      "upstreamGeneratedAt": "2026-12-05T15:01:42+00:00",
+      "upstreamGeneratedAt": "2026-12-06T15:01:41+00:00",
       "population": {
         "value": 1362863,
         "reference": "1 gennaio 2026 (stima)",
         "source": "ISTAT POSAS"
       },
       "weather": {
-        "validAt": "2026-12-05T15:00:00Z",
-        "run": "2026120512",
+        "validAt": "2026-12-06T15:00:00Z",
+        "run": "2026120612",
         "description": "Cielo sereno",
-        "temperatureC": 8.3,
-        "min24hC": -0.7,
-        "max24hC": 8.3,
+        "temperatureC": 8,
+        "min24hC": -0.4,
+        "max24hC": 8,
         "precipitation24hMm": 0,
-        "humidityPct": 59,
-        "windKmh": 1.8,
-        "maxGust24hKmh": 7.9,
+        "humidityPct": 56,
+        "windKmh": 1.2,
+        "maxGust24hKmh": 8.9,
         "source": "ItaliaMeteo ICON-2I",
         "license": "CC BY 4.0"
       },
