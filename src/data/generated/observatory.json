@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "refreshedAt": "2026-12-15T15:04:58+00:00",
+  "refreshedAt": "2026-12-16T15:05:38+00:00",
   "attribution": {
     "provider": "AgID - Cruscotto Italia",
     "providerUrl": "https://cruscotto-italia.dati.gov.it/",
@@ -14,23 +14,23 @@
       "name": "Roma",
       "province": "RM",
       "region": "Lazio",
-      "upstreamGeneratedAt": "2026-12-15T15:04:58+00:00",
+      "upstreamGeneratedAt": "2026-12-16T15:05:38+00:00",
       "population": {
         "value": 2745062,
         "reference": "1 gennaio 2026 (stima)",
         "source": "ISTAT POSAS"
       },
       "weather": {
-        "validAt": "2026-12-15T15:00:00Z",
-        "run": "2026121512",
+        "validAt": "2026-12-16T15:00:00Z",
+        "run": "2026121612",
         "description": "Prevalentemente sereno",
-        "temperatureC": 13.3,
-        "min24hC": 2.4,
-        "max24hC": 13.7,
+        "temperatureC": 13.1,
+        "min24hC": 6.3,
+        "max24hC": 15.7,
         "precipitation24hMm": 0,
-        "humidityPct": 50,
-        "windKmh": 3.1,
-        "maxGust24hKmh": 9.1,
+        "humidityPct": 80,
+        "windKmh": 1.6,
+        "maxGust24hKmh": 12.5,
         "source": "ItaliaMeteo ICON-2I",
         "license": "CC BY 4.0"
       },
@@ -83,8 +83,8 @@
         "source": "ISPRA SNPA"
       },
       "healthServices": {
-        "pharmacies": 837,
-        "paraPharmacies": 289,
+        "pharmacies": 838,
+        "paraPharmacies": 292,
         "hospitals": 68,
         "hospitalBeds": 13731,
         "source": "Ministero della Salute"
@@ -127,23 +127,23 @@
       "name": "Milano",
       "province": "MI",
       "region": "Lombardia",
-      "upstreamGeneratedAt": "2026-12-15T15:01:42+00:00",
+      "upstreamGeneratedAt": "2026-12-16T15:01:56+00:00",
       "population": {
         "value": 1362863,
         "reference": "1 gennaio 2026 (stima)",
         "source": "ISTAT POSAS"
       },
       "weather": {
-        "validAt": "2026-12-15T15:00:00Z",
-        "run": "2026121512",
-        "description": "Cielo sereno",
-        "temperatureC": 8.1,
-        "min24hC": 0.9,
-        "max24hC": 8.1,
-        "precipitation24hMm": 0,
-        "humidityPct": 71,
-        "windKmh": 2.6,
-        "maxGust24hKmh": 13,
+        "validAt": "2026-12-16T15:00:00Z",
+        "run": "2026121612",
+        "description": "Nuvoloso",
+        "temperatureC": 6.4,
+        "min24hC": 5,
+        "max24hC": 6.4,
+        "precipitation24hMm": 1.8,
+        "humidityPct": 69,
+        "windKmh": 3.4,
+        "maxGust24hKmh": 14.3,
         "source": "ItaliaMeteo ICON-2I",
         "license": "CC BY 4.0"
       },
@@ -210,407 +210,11 @@
         "source": "ISTAT"
       },
       "officialLive": {
-        "refreshedAt": "2026-12-15T05:34:10.374852",
+        "refreshedAt": "2026-12-16T05:34:12.313514",
         "sourceStatus": "live",
         "items": [
           {
-            "id": "a7145c103ba5feb3d187",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Elettricità · Via TARVISIO 32",
-            "summary": "Carreggiata · Zona GRECO - SEGNANO",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-11-19T10:34:41.364Z",
-            "startsAt": "2026-11-18T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.49823374,
-            "longitude": 9.20473114,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "7c097e346c0aeb279bb3",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Acqua Potabile · Via TRENTACOSTE DOMENICO FRONTE PALO LUCE 15",
-            "summary": "Marciapiede e Carreggiata · Zona LAMBRATE - ORTICA",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-11-19T11:33:45.429Z",
-            "startsAt": "2026-11-18T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.473543,
-            "longitude": 9.24565669,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "d46be04d8762d449ecb1",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Acqua Potabile · Via GROSSETO 7",
-            "summary": "Marciapiede e Carreggiata · Zona VILLAPIZZONE - CAGNOLA - BOLDINASCO",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-11-19T11:54:45.338Z",
-            "startsAt": "2026-11-18T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.49987324,
-            "longitude": 9.14998136,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "c0f19d3c663c986f40fa",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Gas · Via PIETRO DA CORTONA 3",
-            "summary": "Marciapiede · Zona CITTA' STUDI",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-11-19T12:14:44.819Z",
-            "startsAt": "2026-11-18T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.46887327,
-            "longitude": 9.22655802,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "432f0cf429fd79366b40",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Acqua potabile · Via GRASSI GIOVANNI BATTISTA 89",
-            "summary": "Marciapiede e Carreggiata · Zona ROSERIO",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-11-19T15:00:05.992Z",
-            "startsAt": "2026-11-18T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.51881097,
-            "longitude": 9.11854721,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "5a4dc65a846ed6d8cd90",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Elettricità · Viale VITTORIO VENETO 14",
-            "summary": "Zona BUENOS AIRES - PORTA VENEZIA - PORTA MONFORTE",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-11-30T06:00:24.776Z",
-            "startsAt": "2026-12-08T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.47620073,
-            "longitude": 9.2020449,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "c3e67b852ef408a1f66a",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Elettricità · Piazza GOBETTI PIETRO FTE55",
-            "summary": "Zona CITTA' STUDI",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-11-30T07:46:03.926Z",
-            "startsAt": "2026-12-08T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.48603167,
-            "longitude": 9.2343189,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "0eabe80c8d148417563e",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Elettricità · Via BORSA MARIO FTE28",
-            "summary": "Zona Q.RE GALLARATESE - Q.RE SAN LEONARDO - LAMPUGNANO",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-11-30T07:54:29.736Z",
-            "startsAt": "2026-12-08T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.50154459,
-            "longitude": 9.10169098,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "0673e85982d28789214f",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Elettricità · Via CILEA FRANCESCO 32",
-            "summary": "Zona Q.RE GALLARATESE - Q.RE SAN LEONARDO - LAMPUGNANO",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-11-30T08:05:21.418Z",
-            "startsAt": "2026-12-08T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.4948537,
-            "longitude": 9.10578501,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "ef6657c11431e3a0d90b",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Elettricità · Via PIERO DELLA FRANCESCA 55N02",
-            "summary": "Zona SARPI",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-11-30T08:13:47.118Z",
-            "startsAt": "2026-12-08T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.48589024,
-            "longitude": 9.16058254,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "03eb0e21e1c38eb661b8",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Elettricità · Via PIERO DELLA FRANCESCA FTE 55",
-            "summary": "Zona SARPI",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-11-30T08:22:31.371Z",
-            "startsAt": "2026-12-08T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.48609224,
-            "longitude": 9.16058124,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "2f2e9c553debccd31960",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Elettricità · Corso PORTA NUOVA (DI) 19",
-            "summary": "Zona BRERA",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-11-30T08:29:39.676Z",
-            "startsAt": "2026-12-08T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.47716781,
-            "longitude": 9.19179875,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "a0772ac87927a6565902",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Elettricità · Via BISCEGLIE 82 Angolo Via Bianca Ceva",
-            "summary": "Zona LORENTEGGIO",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-12-01T14:37:17.259Z",
-            "startsAt": "2026-12-08T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.45075146,
-            "longitude": 9.11858552,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "2cf4ad3c9f6f106ea9fc",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Acqua potabile · Via OZANAM FEDERICO 12",
-            "summary": "Zona BUENOS AIRES - PORTA VENEZIA - PORTA MONFORTE",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-12-02T12:40:31.209Z",
-            "startsAt": "2026-12-08T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.48030882,
-            "longitude": 9.21325836,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "3eb772d7514ec16e8449",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Acqua Potabile · Via CASCINA BAROCCO ANGOLO VIA BERNSTEIN",
-            "summary": "Zona FORZE ARMATE",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-12-02T13:54:46.374Z",
-            "startsAt": "2026-12-08T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.46180626,
-            "longitude": 9.1086392,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "7c83b193c5a401cf20b4",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Acqua potabile · Via CASCINA BAROCCO P.L. 28",
-            "summary": "Zona FORZE ARMATE",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-12-02T14:08:26.860Z",
-            "startsAt": "2026-12-08T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.46194215,
-            "longitude": 9.10859125,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "acb5516f33b2ff0edcc0",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Gas · Via TRANSITI (DEI) 27",
-            "summary": "Zona LORETO - CASORETTO - NOLO",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-12-03T05:28:19.364Z",
-            "startsAt": "2026-12-08T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.49097981,
-            "longitude": 9.2185501,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "7f2d5e1b7ac3085dc741",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Elettricità · Via VARESINA 132, Angolo Via Monte Altissimo",
-            "summary": "Zona VILLAPIZZONE - CAGNOLA - BOLDINASCO",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-12-04T09:01:38.037Z",
-            "startsAt": "2026-12-08T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.50137102,
-            "longitude": 9.14116833,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "4b6708ca96e31fa5638b",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Elettricità · Piazzale SANTORRE DI SANTAROSA 4",
-            "summary": "Zona VILLAPIZZONE - CAGNOLA - BOLDINASCO",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-12-04T09:17:42.902Z",
-            "startsAt": "2026-12-08T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.50059318,
-            "longitude": 9.14022955,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "d9656fe9bd34b5930050",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Elettricità · Via PANTELLERIA 9",
-            "summary": "Zona VILLAPIZZONE - CAGNOLA - BOLDINASCO",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-12-04T09:21:39.760Z",
-            "startsAt": "2026-12-08T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.49921513,
-            "longitude": 9.14197069,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "d18f5c026291659fd4f4",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Videosorveglianza · Via BRUNELLESCHI FILIPPO 16",
-            "summary": "Marciapiede · Zona GIAMBELLINO",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-12-09T04:27:05.653Z",
-            "startsAt": "2026-12-08T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.44668202,
-            "longitude": 9.14509399,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "ae47068192d2d83773c4",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Videosorveglianza · Via VESPRI SICILIANI 60",
-            "summary": "Marciapiede · Zona GIAMBELLINO",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-12-09T04:30:06.567Z",
-            "startsAt": "2026-12-08T23:00:00.000Z",
-            "endsAt": "2026-12-17T23:00:00.000Z",
-            "latitude": 45.45208294,
-            "longitude": 9.1468907,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "e9041759308b7021ef80",
+            "id": "f89bf3278f420fedf266",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -628,7 +232,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "ae4f3c2935b38785aedd",
+            "id": "95ff9b9ba3131112f983",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -646,7 +250,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "1d8a7c00e92f0353851b",
+            "id": "6e6f4cec31c79ee4e3da",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -664,7 +268,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "75b15e793dcbb9ab514a",
+            "id": "7be0d39c80d1d405c17b",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -682,7 +286,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "e75f34f9c2e66179a749",
+            "id": "be60e37da511ac4af99a",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -700,7 +304,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "bc68f394b93dd9f9c094",
+            "id": "e6f0559eccf3961f8e3c",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -718,7 +322,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "a6091232d138ab53351e",
+            "id": "8b0159d5f1d73cf1a8ee",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -736,7 +340,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "f6fe9173f54fd5ce7d2b",
+            "id": "6818923059cb297ecc0f",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -754,7 +358,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "578c1a2f78c06e7e2d93",
+            "id": "589f835e6bdc633556f7",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -772,7 +376,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "3e7f2c59bda1c3ec9339",
+            "id": "229901e7148f0ca840c8",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -790,7 +394,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "2090a9fcfa5bacea96c3",
+            "id": "97ccddcbc6144593d0f0",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -808,7 +412,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "b8f2ed95acd2301fddf4",
+            "id": "13620405d6f9a92aef03",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -826,25 +430,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "ad6bd49ddb639a238647",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Elettricità · Via MODENA GUSTAVO 28",
-            "summary": "Zona BUENOS AIRES - PORTA VENEZIA - PORTA MONFORTE",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-12-02T05:55:11.324Z",
-            "startsAt": "2026-12-09T23:00:00.000Z",
-            "endsAt": "2026-12-18T23:00:00.000Z",
-            "latitude": 45.47074677,
-            "longitude": 9.21649068,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "454c32d40a6bc39db87b",
+            "id": "eaf63f7325f48bb03f38",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -862,7 +448,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "4b5e44205d32537b3eb7",
+            "id": "7311530323c03b972a69",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -880,7 +466,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "6cc7d01a371f721fa1e0",
+            "id": "e93889f030ca48e751cd",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -898,7 +484,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "59cb603f302dcf7ae852",
+            "id": "55526b2396bb9f360456",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -916,7 +502,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "71d5b457213b9485b95c",
+            "id": "066429196b851c5b0e4e",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -934,7 +520,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "862f25859aec3b79b2cc",
+            "id": "7065a284fa72c9d832ea",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -952,7 +538,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "cb5677d88713897c3867",
+            "id": "e5f04a490a42c4846d15",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -970,7 +556,25 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "f687e75cabc67d035326",
+            "id": "24c731af52ef7d1cd2a9",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Telecomunicazioni · Via RIPAMONTI GIUSEPPE 97-99",
+            "summary": "Marciapiede · Zona SCALO ROMANA",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-15T08:16:59.046Z",
+            "startsAt": "2026-12-14T23:00:00.000Z",
+            "endsAt": "2026-12-18T23:00:00.000Z",
+            "latitude": 45.44096589,
+            "longitude": 9.19986125,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "e5431c4bc6ae3ce99e61",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -988,7 +592,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "07949022604987b3c321",
+            "id": "1d83304a54b887d50a12",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1006,7 +610,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "9a76d485dcb8543c0dde",
+            "id": "8acfb48793207c8a9a91",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1024,7 +628,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "d413212f01257b366ae0",
+            "id": "93d4ce62b35c5265a5ae",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1042,7 +646,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "360f780a895305b62fdd",
+            "id": "1baadc749cd0e0ff43ed",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1060,7 +664,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "296c183fa49b737ff04f",
+            "id": "5cacad3f4eca0a1bb230",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1078,7 +682,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "457ba92a594813b03a88",
+            "id": "129d853715b03ec4785b",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1096,7 +700,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "7061751867ec7f7966ad",
+            "id": "798076a8d3a6b8626059",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1114,7 +718,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "0d3b498de842ac74dd73",
+            "id": "714ea5e7d21310799094",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1132,7 +736,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "ce029e7c9a7f98204b93",
+            "id": "603af1598d3082829b93",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1150,7 +754,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "413e261525d2d4ae396a",
+            "id": "94f3bbfb29851040bddd",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1168,7 +772,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "7ff596df41f7fed464b2",
+            "id": "b51c18937b8495973544",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1186,7 +790,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "46dff5c946f5252e6a6a",
+            "id": "88c6db0debdb72f29271",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1204,7 +808,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "a1189a6e6108ce0c7c42",
+            "id": "e802d04ef9bc4c890076",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1222,7 +826,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "d0ae8b75b41105bddcd2",
+            "id": "e4b683dd6ad6a064edd5",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1240,7 +844,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "95362440b8cdf3164616",
+            "id": "8bf972214f67b2942e3a",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1258,25 +862,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "9bf146dcf7dd9796f3c9",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Telecomunicazioni · Via RIPAMONTI GIUSEPPE 166",
-            "summary": "Marciapiede · Zona VIGENTINO - Q.RE FATIMA",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-12-10T11:35:58.448Z",
-            "startsAt": "2026-12-09T23:00:00.000Z",
-            "endsAt": "2026-12-21T23:00:00.000Z",
-            "latitude": 45.4354837,
-            "longitude": 9.20066555,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "3bb0ed31830ab25dd91f",
+            "id": "11372c56cb03393e7650",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1294,7 +880,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "90a9ccb9ef8caef126da",
+            "id": "6139018b37b00e8fc4aa",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1312,7 +898,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "e07c63728be6c2ebe4d1",
+            "id": "a4f180beedaf73bfd18a",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1330,7 +916,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "5b0639840fb41fc0a819",
+            "id": "2fb2e75cefb7b5c08c56",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1348,7 +934,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "bd6f484aaeaf7191d165",
+            "id": "fd41f66454879870f940",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1366,7 +952,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "ea9ca84f08c1c169bee1",
+            "id": "7b526c8799f7f379de82",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1384,7 +970,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "05a635559494700fd6e3",
+            "id": "bc1101bc263a52895cba",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1402,7 +988,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "68604e57f8669918d426",
+            "id": "689564014a15fff3413f",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1420,7 +1006,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "43f4e811c2336eb47fd6",
+            "id": "e8c39febc32cb8fff476",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1438,7 +1024,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "72b1da5aec5557a91fcd",
+            "id": "fc82870868a813c04cb0",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1456,7 +1042,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "45bd5a69375fe8e62df3",
+            "id": "091d5f9d920f369a4d9e",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1474,7 +1060,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "cfb0500e2bc2c961689d",
+            "id": "9b3c1bc7aafc354011fa",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1492,7 +1078,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "4b59cd0bf425e24c4a3e",
+            "id": "523aed1a70fa6c9e0e1a",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1510,7 +1096,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "d7c702284452820ddf33",
+            "id": "2e38e8c79ce72bf4f6e8",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1528,7 +1114,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "14feb16fd6c72bb63893",
+            "id": "37f055ba380e262dfc48",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1546,7 +1132,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "a193a52bafa66bcab4ca",
+            "id": "8628211a4600a679f332",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1564,7 +1150,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "21b6f7a809f0e00cf8ee",
+            "id": "82789fcb96636caa9ecf",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1582,7 +1168,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "ff2de298b74063cca98e",
+            "id": "2e3361d8066912d4b3ee",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1600,7 +1186,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "fdd4ddd7ef3c20a5835e",
+            "id": "cb28a9363ce6891c23b0",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1618,7 +1204,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "191c25b4d42b0b10a52c",
+            "id": "b44e7cd86853f6c22ff0",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1636,7 +1222,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "1ecfffeb75c0da680a08",
+            "id": "110db1fd0735582ba055",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1654,7 +1240,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "b2392452e9443041546d",
+            "id": "d203c38e21baa0f4a9dc",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1672,7 +1258,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "916dd5bfe287488d3a82",
+            "id": "8bda50c5a9d228bb95f4",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1690,7 +1276,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "efe455dc7ff3eae6dd0b",
+            "id": "fc839f7909c68b25bef5",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1708,7 +1294,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "909faba6b0a4899fc390",
+            "id": "8803754a80e7daebcdcb",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1726,7 +1312,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "9616f84d2fece79c5add",
+            "id": "2e4ea5c858b8fdee246d",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1744,7 +1330,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "8438f4d4f4f5b4894176",
+            "id": "3c2277509e987786b7c2",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1762,7 +1348,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "e5bcf00c8d0ee35765c2",
+            "id": "a82257d1faa6a20589ac",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1780,7 +1366,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "e7c4d17b16a1a9c65e84",
+            "id": "107d9412b5b5091d51ed",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1798,7 +1384,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "be11c2f07933b4569ec6",
+            "id": "a4f6bd1e0a1161c2f071",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1816,7 +1402,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "1a7a6285530a86a7a751",
+            "id": "28b624c8934856c09976",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1834,7 +1420,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "6b2a6cad70b4cb9455e6",
+            "id": "b71a3b0d150c248f65c6",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1852,7 +1438,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "d954af516c7f9a61156c",
+            "id": "10f40cc33fd8e118faa5",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1870,7 +1456,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "3e0b497627aad3c4140c",
+            "id": "8896edb5352a29fc28f2",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1888,7 +1474,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "ab3b3ae176f01b0f54ed",
+            "id": "0606474c3078848d7052",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1906,7 +1492,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "454855ec9f7b678556b7",
+            "id": "50b0274ec8e7f08d18ca",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1924,7 +1510,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "92cb669d87ef53b635c1",
+            "id": "f822a436c65a2901db60",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1942,7 +1528,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "2c6a49a7bdca66b1fa3d",
+            "id": "b1ce8b38fce3e61ecb31",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1960,7 +1546,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "d5575851f26a37961e57",
+            "id": "1a377ee54587bcef7d26",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1978,7 +1564,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "a8ceeeae004bb18c54b1",
+            "id": "3cd8a25ac1dd5c338065",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -1996,7 +1582,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "88004092e8bb538e2d22",
+            "id": "a4bfcf915458730f47b3",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2014,7 +1600,79 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "ebb799a30df62334da77",
+            "id": "3cb91c515e63caa23334",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Acqua potabile · Via MARCO BRUTO 18",
+            "summary": "Zona TALIEDO - MORSENCHIO - Q.RE FORLANINI",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-09T07:41:20.890Z",
+            "startsAt": "2026-12-15T23:00:00.000Z",
+            "endsAt": "2026-12-24T23:00:00.000Z",
+            "latitude": 45.45886897,
+            "longitude": 9.23967898,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "2491de17fda834798c0e",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Acqua potabile · Via MAROCCO PIETRO 15",
+            "summary": "Zona LORETO - CASORETTO - NOLO",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-09T10:02:18.760Z",
+            "startsAt": "2026-12-15T23:00:00.000Z",
+            "endsAt": "2026-12-24T23:00:00.000Z",
+            "latitude": 45.49023299,
+            "longitude": 9.21256221,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "b930811a76053da72a6d",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Acqua potabile · Via ARQUA' 21",
+            "summary": "Zona LORETO - CASORETTO - NOLO",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-09T10:08:24.078Z",
+            "startsAt": "2026-12-15T23:00:00.000Z",
+            "endsAt": "2026-12-24T23:00:00.000Z",
+            "latitude": 45.49333582,
+            "longitude": 9.22700712,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "490a457b604acc1f3f55",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Acqua Potabile · Via BALDUCCIO DA PISA 15P01",
+            "summary": "Zona SCALO ROMANA",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-10T06:38:49.968Z",
+            "startsAt": "2026-12-15T23:00:00.000Z",
+            "endsAt": "2026-12-24T23:00:00.000Z",
+            "latitude": 45.44202734,
+            "longitude": 9.20791356,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "83177d8f39034c466462",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2032,7 +1690,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "de2e711605e9337759d4",
+            "id": "34f1ac6dcb97a1bdfc9f",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2050,7 +1708,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "e1506f54d597697394c7",
+            "id": "5617f817e88c13b6944a",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2068,7 +1726,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "45d88c113d4ea485826f",
+            "id": "4fb432ccad8cc7aa5f52",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2086,7 +1744,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "1596301619defcdd68d2",
+            "id": "37a295e532efa8dbcabe",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2104,7 +1762,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "deea234ffb3e119f6c3c",
+            "id": "8c459cf5d6f8b2987829",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2122,7 +1780,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "7ad1add3b512b574a8af",
+            "id": "4ab583f380bbea416af1",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2140,7 +1798,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "ac7a8121d13e1c29cd94",
+            "id": "07af75ccd8434726d250",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2158,7 +1816,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "4f1273921b6ba11d0510",
+            "id": "f42f62b272b7156a3f2c",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2176,7 +1834,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "cdd47a3f55a630ed69ab",
+            "id": "415f549fd2e975f02108",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2194,7 +1852,25 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "ff3c620ea27ca025767d",
+            "id": "f8af7f0bfa89e17282b1",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Acqua Potabile · Via ORNATO LUIGI 140",
+            "summary": "Marciapiede e Carreggiata · Zona NIGUARDA - CA' GRANDA - PRATO CENTENARO - Q.RE FULVIO TESTI",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-15T05:56:54.208Z",
+            "startsAt": "2026-12-13T23:00:00.000Z",
+            "endsAt": "2026-12-26T23:00:00.000Z",
+            "latitude": 45.52587319,
+            "longitude": 9.19257025,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "9f33a5fc9d2c3f2d61d2",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2212,7 +1888,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "b3c6b2b81a9baef947cf",
+            "id": "09231ebd3ac8e7c53980",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2230,7 +1906,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "d9531f254a85c82d1dc5",
+            "id": "8b9052333c2c7709b8bc",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2248,7 +1924,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "e8895144ece0116d0d38",
+            "id": "f49bd01e6d04d2c44316",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2266,7 +1942,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "5cc41b1859c011607f40",
+            "id": "0c65eaa04772e8fb2283",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2284,7 +1960,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "2f0cbd0d5461f5c7052f",
+            "id": "da3f0b09fffc0f9c0b2d",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2302,7 +1978,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "d40f350000f128a1954b",
+            "id": "5d6f35146d7f324b8651",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2320,7 +1996,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "e9e05d7c9db415136f4e",
+            "id": "6ab53bc67528502a530e",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2338,25 +2014,7 @@
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           },
           {
-            "id": "673c5407bfeaf36bb10b",
-            "kind": "official",
-            "sourceType": "official",
-            "sourceLabel": "Comune di Milano · Open Data",
-            "verified": true,
-            "title": "Gas · Via TERRUGGIA GIOVANNI 21",
-            "summary": "Marciapiede · Zona NIGUARDA - CA' GRANDA - PRATO CENTENARO - Q.RE FULVIO TESTI",
-            "category": "Lavori e servizi",
-            "status": "active",
-            "publishedAt": "2026-11-30T12:26:51.133Z",
-            "startsAt": "2026-11-29T23:00:00.000Z",
-            "endsAt": "2026-12-28T23:00:00.000Z",
-            "latitude": 45.51734213,
-            "longitude": 9.18886125,
-            "locationPrecision": "exact",
-            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
-          },
-          {
-            "id": "d6f9c0a3647a97160dda",
+            "id": "d7d7fd33baf81f0400a3",
             "kind": "official",
             "sourceType": "official",
             "sourceLabel": "Comune di Milano · Open Data",
@@ -2370,6 +2028,348 @@
             "endsAt": "2026-12-28T23:00:00.000Z",
             "latitude": 45.51851146,
             "longitude": 9.21299874,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "265693ed0854419bf48f",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Acqua Potabile · Via PASOLINI PIER PAOLO PALO LUCE 88",
+            "summary": "Marciapiede e Carreggiata · Zona MAGGIORE - MUSOCCO - CERTOSA",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-01T06:28:18.533Z",
+            "startsAt": "2026-11-30T23:00:00.000Z",
+            "endsAt": "2026-12-29T23:00:00.000Z",
+            "latitude": 45.51206656,
+            "longitude": 9.10016201,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "6b045cbb3d7a9f3342f4",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Acqua Potabile · Via CROLLALANZA (DEI) 10",
+            "summary": "Marciapiede · Zona PORTA TICINESE - CONCHETTA",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-01T06:57:14.865Z",
+            "startsAt": "2026-11-30T23:00:00.000Z",
+            "endsAt": "2026-12-29T23:00:00.000Z",
+            "latitude": 45.44549514,
+            "longitude": 9.16690636,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "4fb3f53204b88136a07c",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Acqua Potabile · Via PASSO DI BRIZIO 8",
+            "summary": "Marciapiede · Zona STADIO - IPPODROMI",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-01T09:34:18.775Z",
+            "startsAt": "2026-11-30T23:00:00.000Z",
+            "endsAt": "2026-12-29T23:00:00.000Z",
+            "latitude": 45.47236584,
+            "longitude": 9.12243239,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "4e9644591bfa6c22658c",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Acqua Potabile · Via BALDINUCCI FILIPPO ANGOLO TARTINI",
+            "summary": "Marciapiede · Zona DERGANO",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-01T11:43:24.090Z",
+            "startsAt": "2026-11-30T23:00:00.000Z",
+            "endsAt": "2026-12-29T23:00:00.000Z",
+            "latitude": 45.50527118,
+            "longitude": 9.17542346,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "e7879680148a3fdb04d7",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Fognatura · Via LOMBROSO CESARE 95",
+            "summary": "Carreggiata · Zona ORTOMERCATO",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-01T12:29:58.810Z",
+            "startsAt": "2026-11-30T23:00:00.000Z",
+            "endsAt": "2026-12-29T23:00:00.000Z",
+            "latitude": 45.4561948,
+            "longitude": 9.23146151,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "34655ea2df4d4293674e",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Acqua Potabile · Via INGEGNOLI FRANCESCO 5",
+            "summary": "Marciapiede e Carreggiata · Zona LORETO - CASORETTO - NOLO",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-01T13:20:13.210Z",
+            "startsAt": "2026-11-30T23:00:00.000Z",
+            "endsAt": "2026-12-29T23:00:00.000Z",
+            "latitude": 45.48647024,
+            "longitude": 9.23153527,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "7dc21fd7420a38c753da",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Fognatura · Via CANELLA GIUSEPPE fronte civ 2",
+            "summary": "Marciapiede e Carreggiata · Zona BANDE NERE",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-02T12:42:43.887Z",
+            "startsAt": "2026-12-01T23:00:00.000Z",
+            "endsAt": "2026-12-29T23:00:00.000Z",
+            "latitude": 45.45994017,
+            "longitude": 9.13304683,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "ae806664f628bb5d1610",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Acqua Potabile · Via RUBENS PIETRO 19",
+            "summary": "Marciapiede e Carreggiata · Zona BANDE NERE",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-03T07:24:16.124Z",
+            "startsAt": "2026-12-02T23:00:00.000Z",
+            "endsAt": "2026-12-29T23:00:00.000Z",
+            "latitude": 45.46713151,
+            "longitude": 9.14353467,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "32c255d298f42e41fedc",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Fognatura · Via IPPOCRATE 45",
+            "summary": "Carreggiata · Zona BOVISASCA",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-10T07:38:36.218Z",
+            "startsAt": "2026-12-08T23:00:00.000Z",
+            "endsAt": "2026-12-29T23:00:00.000Z",
+            "latitude": 45.52210607,
+            "longitude": 9.16418366,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "24d79b80879bd7acfbae",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Acqua Potabile · Via QUARANTA BERNARDO ANG. GARGANO",
+            "summary": "Carreggiata · Zona SCALO ROMANA",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-02T10:39:55.176Z",
+            "startsAt": "2026-12-01T23:00:00.000Z",
+            "endsAt": "2026-12-30T23:00:00.000Z",
+            "latitude": 45.43654092,
+            "longitude": 9.20610927,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "6dfee43f41af60e4f323",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Acqua Potabile · Via PITTERI RICCARDO 58",
+            "summary": "Marciapiede · Zona LAMBRATE - ORTICA",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-02T10:47:31.497Z",
+            "startsAt": "2026-12-01T23:00:00.000Z",
+            "endsAt": "2026-12-30T23:00:00.000Z",
+            "latitude": 45.47563277,
+            "longitude": 9.24776397,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "9b7f46169fd83e038147",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Acqua Potabile · Via DE NICOLA ENRICO Via DE PRETIS AGOSTINO",
+            "summary": "Carreggiata · Zona BARONA",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-02T11:29:09.980Z",
+            "startsAt": "2026-12-01T23:00:00.000Z",
+            "endsAt": "2026-12-30T23:00:00.000Z",
+            "latitude": 45.43197077,
+            "longitude": 9.15480491,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "5f8816b4a1423c17b944",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Gas · Via FORZE ARMATE (DELLE) 188",
+            "summary": "Marciapiede · Zona FORZE ARMATE",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-02T13:02:34.461Z",
+            "startsAt": "2026-12-01T23:00:00.000Z",
+            "endsAt": "2026-12-30T23:00:00.000Z",
+            "latitude": 45.46045583,
+            "longitude": 9.11508608,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "de30f9701712430a03e0",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Gas · Via VALLE ANZASCA 27",
+            "summary": "Marciapiede · Zona BAGGIO - Q.RE DEGLI OLMI - Q.RE VALSESIA",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-02T13:30:05.633Z",
+            "startsAt": "2026-12-01T23:00:00.000Z",
+            "endsAt": "2026-12-30T23:00:00.000Z",
+            "latitude": 45.4573106,
+            "longitude": 9.09063481,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "9e90594d4a60b15a0caf",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Fognatura · Piazzale GIULIO CESARE 21",
+            "summary": "Carreggiata · Zona TRE TORRI",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-02T14:18:20.239Z",
+            "startsAt": "2026-12-01T23:00:00.000Z",
+            "endsAt": "2026-12-30T23:00:00.000Z",
+            "latitude": 45.47512881,
+            "longitude": 9.15501796,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "accb5524a7cb93d07bd8",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Acqua Potabile · Via IMPERIA 3",
+            "summary": "Marciapiede · Zona TIBALDI",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-03T07:42:12.102Z",
+            "startsAt": "2026-12-02T23:00:00.000Z",
+            "endsAt": "2026-12-31T23:00:00.000Z",
+            "latitude": 45.44178095,
+            "longitude": 9.17496104,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "09845fc62bd83d0b710e",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Teleriscaldamento · Via BOFFALORA 12",
+            "summary": "Carreggiata · Zona STADERA - CHIESA ROSSA - Q.RE TORRETTA - CONCA FALLATA",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-03T08:18:01.179Z",
+            "startsAt": "2026-12-02T23:00:00.000Z",
+            "endsAt": "2026-12-31T23:00:00.000Z",
+            "latitude": 45.42585343,
+            "longitude": 9.1652536,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "0aa495bd73716f6506c5",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Elettricità · Via SESTO CALENDE 12",
+            "summary": "Marciapiede · Zona QT 8",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-03T09:33:33.626Z",
+            "startsAt": "2026-12-02T23:00:00.000Z",
+            "endsAt": "2026-12-31T23:00:00.000Z",
+            "latitude": 45.48438348,
+            "longitude": 9.13770944,
+            "locationPrecision": "exact",
+            "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
+          },
+          {
+            "id": "84621212fe97cb6b7dab",
+            "kind": "official",
+            "sourceType": "official",
+            "sourceLabel": "Comune di Milano · Open Data",
+            "verified": true,
+            "title": "Acqua Potabile · Via SILVA GUGLIELMO 33",
+            "summary": "Marciapiede · Zona DE ANGELI - MONTE ROSA",
+            "category": "Lavori e servizi",
+            "status": "active",
+            "publishedAt": "2026-12-03T09:43:32.091Z",
+            "startsAt": "2026-12-02T23:00:00.000Z",
+            "endsAt": "2026-12-31T23:00:00.000Z",
+            "latitude": 45.47882326,
+            "longitude": 9.14785169,
             "locationPrecision": "exact",
             "ctaUrl": "https://dati.comune.milano.it/dataset/ds925_avvisi-di-manomissione"
           }
