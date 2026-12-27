@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "refreshedAt": "2026-12-26T15:04:55+00:00",
+  "refreshedAt": "2026-12-27T15:04:52+00:00",
   "attribution": {
     "provider": "AgID - Cruscotto Italia",
     "providerUrl": "https://cruscotto-italia.dati.gov.it/",
@@ -14,23 +14,23 @@
       "name": "Roma",
       "province": "RM",
       "region": "Lazio",
-      "upstreamGeneratedAt": "2026-12-26T15:04:55+00:00",
+      "upstreamGeneratedAt": "2026-12-27T15:04:52+00:00",
       "population": {
         "value": 2745062,
         "reference": "1 gennaio 2026 (stima)",
         "source": "ISTAT POSAS"
       },
       "weather": {
-        "validAt": "2026-12-26T15:00:00Z",
-        "run": "2026122612",
-        "description": "Cielo sereno",
-        "temperatureC": 13.2,
-        "min24hC": 1.4,
-        "max24hC": 13.2,
+        "validAt": "2026-12-27T15:00:00Z",
+        "run": "2026122712",
+        "description": "Nuvoloso",
+        "temperatureC": 11.5,
+        "min24hC": 4.5,
+        "max24hC": 13.3,
         "precipitation24hMm": 0,
-        "humidityPct": 55,
-        "windKmh": 6,
-        "maxGust24hKmh": 15.7,
+        "humidityPct": 66,
+        "windKmh": 3.4,
+        "maxGust24hKmh": 17.8,
         "source": "ItaliaMeteo ICON-2I",
         "license": "CC BY 4.0"
       },
@@ -97,7 +97,7 @@
         "source": "ISTAT"
       },
       "officialLive": {
-        "refreshedAt": "2026-12-26T16:28:29.984Z",
+        "refreshedAt": "2026-12-27T16:59:28.254Z",
         "sourceStatus": "live",
         "items": [
           {
@@ -217,23 +217,23 @@
       "name": "Milano",
       "province": "MI",
       "region": "Lombardia",
-      "upstreamGeneratedAt": "2026-12-26T15:01:42+00:00",
+      "upstreamGeneratedAt": "2026-12-27T15:01:41+00:00",
       "population": {
         "value": 1362863,
         "reference": "1 gennaio 2026 (stima)",
         "source": "ISTAT POSAS"
       },
       "weather": {
-        "validAt": "2026-12-26T15:00:00Z",
-        "run": "2026122612",
-        "description": "Cielo sereno",
-        "temperatureC": 7,
-        "min24hC": 0.8,
-        "max24hC": 7,
+        "validAt": "2026-12-27T15:00:00Z",
+        "run": "2026122712",
+        "description": "Nebbia",
+        "temperatureC": 4.7,
+        "min24hC": 0.3,
+        "max24hC": 5.6,
         "precipitation24hMm": 0,
-        "humidityPct": 91,
-        "windKmh": 3.2,
-        "maxGust24hKmh": 14.4,
+        "humidityPct": 96,
+        "windKmh": 5.2,
+        "maxGust24hKmh": 19,
         "source": "ItaliaMeteo ICON-2I",
         "license": "CC BY 4.0"
       },
